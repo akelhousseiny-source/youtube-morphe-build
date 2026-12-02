@@ -8,7 +8,9 @@ parallel-jobs = 1
 
 [YouTube-Morphe]
 app-name = "YouTube"
-build-mode = "both"
+build-mode = "apk"
+arch = "arm64-v8a"
+included-patches = "'Add to queue'"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 enable-update-checks = true
